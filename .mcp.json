@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "fish-audio": {
+      "command": "npx",
+      "args": ["-y", "@alanse/fish-audio-mcp-server"],
+      "env": {
+        "FISH_API_KEY": "${FISH_API_KEY}",
+        "FISH_MODEL_ID": "s1",
+        "FISH_OUTPUT_FORMAT": "mp3",
+        "FISH_STREAMING": "false",
+        "FISH_LATENCY": "balanced",
+        "AUDIO_OUTPUT_DIR": "public"
+      }
+    }
+  }
+}
